@@ -9,8 +9,10 @@ namespace DroneDispatcher
         {
             string logEntry = $"{DateTime.Now},{droneId},{location}";
 
-            StreamWriter writer = new StreamWriter("dispatch_log.csv", true);
-            writer.WriteLine(logEntry);
+            using (StreamWriter writer = new StreamWriter("dispatch_log.csv", true))
+            {
+                writer.WriteLine(logEntry);
+            }
         }
     }
 }
