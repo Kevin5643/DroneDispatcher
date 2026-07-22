@@ -23,7 +23,7 @@ namespace DroneDispatcher
         {
             Console.WriteLine($"\n--- Dispatching Fleet to {targetLocation} ---");
 
-            for (int droneNumber = 0; droneNumber <= droneFleet.Count; droneNumber++)
+            for (int droneNumber = 0; droneNumber < droneFleet.Count; droneNumber++)
             {
                 BaseDrone currentDrone = droneFleet[droneNumber];
                 currentDrone.FlyTo(targetLocation, distance);
