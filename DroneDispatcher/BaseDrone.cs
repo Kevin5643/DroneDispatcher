@@ -19,7 +19,7 @@ namespace DroneDispatcher
         {
             int batteryCost = distance * 2;
 
-            BatteryLevel -= batteryCost;
+            BatteryLevel = Math.Max(0, BatteryLevel - batteryCost);
 
             Console.WriteLine($"Drone {DroneID} flew to {location}. Battery remaining: {BatteryLevel}%");
         }
