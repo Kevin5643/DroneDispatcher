@@ -30,5 +30,18 @@ namespace DroneDispatcher
                 logger.LogDispatch(currentDrone.DroneID, targetLocation);
             }
         }
+
+        public void PerformMaintenance()
+        {
+            Console.WriteLine("\n--- Running Maintenance Checks ---");
+
+            foreach (BaseDrone drone in droneFleet)
+            {
+                if (drone is MaintenanceDrone maintenanceDrone)
+                {
+                    maintenanceDrone.PerformRepair();
+                }
+            }
+        }
     }
 }
