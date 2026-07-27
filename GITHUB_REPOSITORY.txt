@@ -1,0 +1,5 @@
+COM326 CW2 - Automated Factory Drone Dispatcher
+Student: Kevin Kealey (B00939647)
+
+Public GitHub repository (full commit history):
+https://github.com/Kevin5643/DroneDispatcher
